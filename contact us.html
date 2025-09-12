@@ -1,144 +1,126 @@
 <!DOCTYPE html>
 <html>
+  <head>
+    <title>Contact us</title>
 
-    <head>
-        <title>Contact us</title>
+    <style>
+      .nav {
+        display: flex;
+      }
 
-        <style>
+      .tree {
+        width: 225;
+        height: 60px;
+        margin-left: 55px;
+      }
 
-        .nav{
-            display:flex;
-        }
+      ul {
+        display: flex;
+        padding-right: 50px;
+      }
 
-        .tree{
-             width:225;
-             height:60px;
-             margin-left:55px;
-        }
+      li {
+        margin-left: 25px;
+        list-style-type: none;
+        font-size: 25px;
+        margin-top: 0px;
+        text-decoration: none;
+      }
 
-        ul{
-          display:flex;
-          padding-right: 50px;
-        }
-        
-        li{
-          margin-left:25px;
-          list-style-type:none;
-          font-size:25px;
-          margin-top:0px;
-          text-decoration:none;
-        }
+      li a {
+        text-decoration: none;
+        color: darkslategray;
+        padding: 5px;
+      }
 
-        li a{
-            text-decoration:none;
-            color:darkslategray;
-            padding:5px; 
-        }
+      .vdsa {
+        display: flex;
+      }
 
-        
+      input[type="text"] {
+        width: 250px;
+        height: 25px;
+        border-radius: 25px;
+        font-size: 15px;
+        border-color: turquoise;
+      }
 
-       .vdsa{
-            display: flex;
-       }
+      input[type="email"] {
+        width: 250px;
+        height: 25px;
+        border-radius: 25px;
+        font-size: 15px;
+        border-color: turquoise;
+      }
 
-       input[type="text"]{
-                         width:250px;
-                         height:25px;
-                         border-radius:25px;
-                         font-size:15px;
-                         border-color:turquoise;
-       }
+      #uman {
+        width: 250;
+        height: 85px;
+        border-radius: 25px;
+        font-size: 15px;
+        border-color: turquoise;
+      }
 
-       input[type="email"]{
-                         width:250px; 
-                         height:25px;
-                         border-radius:25px;
-                         font-size:15px;
-                         border-color:turquoise;
-       }
+      .you {
+        width: 150px;
+        height: 35px;
+        background-color: rgb(38, 0, 255);
+        color: white;
+        border-radius: 25px;
+        margin-top: 25px;
+        border: none;
+      }
 
-        #uman{
-              width:250;
-              height:85px;
-              border-radius:25px;
-              font-size:15px;
-              border-color:turquoise;
-        }
+      .qwerty {
+        margin-top: 50px;
+        margin-left: 100px;
+      }
 
-       .you{
-           width:150px;
-           height:35px;
-           background-color:rgb(38, 0, 255);
-           color:white;
-           border-radius:25px;
-           margin-top:25px;
-           border:none;
-       }
+      .asdf {
+        width: 750px;
+        height: 600px;
+        opacity: 0.6;
+      }
+    </style>
+  </head>
 
-       .qwerty{
-              margin-top: 50px;
-              margin-left:100px;
-       }
+  <body>
+    <div class="nav">
+      <a href="index.html"><img src="BOOK LOGO.png" class="tree" /></a>
 
-       .asdf{
-          width:750px;
-          height:600px;
-          opacity: 0.6;
-       }
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Books.html">Books</a></li>
+        <li><a href="about us.html">About Us</a></li>
+        <li><a href="contact us.html">Contact Us</a></li>
+      </ul>
+    </div>
 
-       
+    <div class="vdsa">
+      <div class="gh">
+        <img src="KASIE.jpg" class="asdf" />
+      </div>
 
-        </style>
+      <div class="qwerty">
+        <h1>Contact us</h1>
 
-    </head>
+        <form>
+          <input type="text" placeholder="Username" /><br />
 
-        <body>
+          <br />
+          <input type="text" placeholder="Email Address" /><br />
 
-            <div class="nav">
+          <br />
+          <input
+            type="text"
+            id="uman"
+            name="uman"
+            placeholder="Message"
+          /><br />
+        </form>
 
-                <a href="PROJECT 1.html"><img src="BOOK LOGO.PNG" class="tree"></a>
-    
-                <ul>
-                    <li><a href="PROJECT 1.html">Home</a></li>
-                    <li><a href="Books.html">Books</a></li>
-                    <li><a href="about us.html">About Us</a></li>
-                    <li><a href="contact us.html">Contact Us</a></li>
-                </ul>
-    
-            </div>
-
-        <div class="vdsa">
-
-            <div class="gh">
-                <img src="KASIE.jpg" class="asdf">
-            </div>
-
-            <div class="qwerty">
-
-                <h1>Contact us</h1>
-
-                <form>
-
-                   
-                    <input type="text" placeholder="Username"><br>
-
-                    <br>
-                    <input type="text" placeholder="Email Address"><br>
-
-                    <br>
-                    <input type="text" id="uman" name="uman" placeholder="Message"><br>
-
-                </form>
-
-                <button class="you">Submit</button><br>
-
-                
-
-            </div>
-
-        </div>
-            
-
-        </body>
-
+        <button class="you">Submit</button><br />
+      </div>
+    </div>
+  </body>
 </html>
